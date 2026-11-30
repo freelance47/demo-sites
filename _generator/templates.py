@@ -311,7 +311,7 @@ header.sc{{background:rgba(14,12,11,.92);backdrop-filter:blur(10px);border-botto
 .hero{{position:relative;min-height:100vh;display:grid;place-items:center;text-align:center;overflow:hidden}}
 .hero>img{{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transform:scale(1.08);animation:z 3s ease forwards}}
 @keyframes z{{to{{transform:scale(1)}}}}
-.hero::after{{content:"";position:absolute;inset:0;background:radial-gradient(ellipse at center,rgba(14,12,11,.35),rgba(14,12,11,.88) 75%),linear-gradient(180deg,rgba(14,12,11,.4),var(--bg))}}
+.hero::after{{content:"";position:absolute;inset:0;background:radial-gradient(ellipse at center,rgba(14,12,11,.25),rgba(14,12,11,.78) 80%),linear-gradient(180deg,rgba(14,12,11,.25) 60%,var(--bg))}}
 .hero-c{{position:relative;z-index:2;padding:120px 24px 80px}}
 .hero .rating{{font-size:13px;letter-spacing:.2em;text-transform:uppercase;color:var(--mut);margin-bottom:28px}}
 .hero .rating b{{color:var(--g)}}
